@@ -1,5 +1,6 @@
-streamlit
-ultralytics
-opencv-python
-pillow
-numpy
+streamlit==1.44.1
+ultralytics==8.4.16
+opencv-python==4.13.0.92
+pillow==11.1.0
+numpy==2.0.1
+tensorflow==2.20.0
